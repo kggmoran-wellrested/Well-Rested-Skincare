@@ -6,7 +6,7 @@
   <title>Editorial — Well Rested Skincare</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garant:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&family=DM+Mono:wght@300;400;500&family=Lora:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&family=DM+Mono:wght@300;400;500&family=Lora:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&display=swap" rel="stylesheet" />
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
@@ -18,7 +18,7 @@
     html { scroll-behavior: smooth; }
     body { font-family: 'Lora', serif; background: var(--white); color: var(--ink); overflow-x: hidden; }
     nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 0 48px; height: 60px; background: rgba(250,250,248,0.92); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); }
-    .nav-logo { font-family: 'Cormorant Garant', serif; font-size: 17px; color: var(--ink); text-decoration: none; }
+    .nav-logo { font-family: 'Cormorant Garamond', serif; font-size: 17px; color: var(--ink); text-decoration: none; }
     .nav-logo span { color: var(--teal); }
     .nav-links { display: flex; gap: 30px; list-style: none; }
     .nav-links a { font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-light); text-decoration: none; transition: color 0.2s; }
@@ -30,12 +30,12 @@
     .header-left { max-width: 600px; }
     .page-eyebrow { font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--teal-light); margin-bottom: 18px; display: flex; align-items: center; gap: 10px; }
     .page-eyebrow::before { content: ''; display: block; width: 24px; height: 1px; background: var(--teal-light); }
-    .page-title { font-family: 'Cormorant Garant', serif; font-size: clamp(40px, 5vw, 68px); letter-spacing: -1.5px; line-height: 1.05; color: var(--white); margin-bottom: 20px; }
+    .page-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(40px, 5vw, 68px); letter-spacing: -1.5px; line-height: 1.05; color: var(--white); margin-bottom: 20px; }
     .page-title em { font-style: italic; color: var(--teal-light); }
     .page-sub { font-size: 15px; font-weight: 300; line-height: 1.8; color: rgba(255,255,255,0.45); max-width: 460px; }
     .header-right { text-align: right; }
     .header-issue { font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(255,255,255,0.25); margin-bottom: 8px; }
-    .header-date { font-family: 'Cormorant Garant', serif; font-size: 18px; color: rgba(255,255,255,0.4); }
+    .header-date { font-family: 'Cormorant Garamond', serif; font-size: 18px; color: rgba(255,255,255,0.4); }
     .cat-nav { display: flex; align-items: center; border-bottom: 1px solid var(--border); overflow-x: auto; padding: 0 64px; background: var(--white); }
     .cat-nav::-webkit-scrollbar { display: none; }
     .cat-nav-item { font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-faint); padding: 18px 20px; cursor: pointer; border-bottom: 2px solid transparent; white-space: nowrap; transition: color 0.2s, border-color 0.2s; background: none; border-top: none; border-left: none; border-right: none; }
@@ -45,12 +45,12 @@
     .featured-article:hover .featured-img-inner { transform: scale(1.02); }
     .featured-img { overflow: hidden; background: var(--off-white); min-height: 480px; position: relative; }
     .featured-img-inner { position: absolute; inset: 0; transition: transform 0.5s ease; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #d4e8d0, #8fb08a); }
-    .featured-img-text { font-family: 'Cormorant Garant', serif; font-size: 80px; color: rgba(255,255,255,0.15); letter-spacing: -3px; }
+    .featured-img-text { font-family: 'Cormorant Garamond', serif; font-size: 80px; color: rgba(255,255,255,0.15); letter-spacing: -3px; }
     .featured-cat-pill { position: absolute; top: 28px; left: 28px; font-family: 'DM Mono', monospace; font-size: 9px; letter-spacing: 0.12em; text-transform: uppercase; background: var(--white); color: var(--teal); padding: 6px 14px; z-index: 2; }
     .featured-content { padding: 56px; display: flex; flex-direction: column; justify-content: center; }
     .featured-label { font-family: 'DM Mono', monospace; font-size: 9px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--teal); margin-bottom: 20px; display: flex; align-items: center; gap: 10px; }
     .featured-label::before { content: ''; display: block; width: 20px; height: 1px; background: var(--teal); }
-    .featured-title { font-family: 'Cormorant Garant', serif; font-size: clamp(28px, 3vw, 44px); letter-spacing: -0.8px; line-height: 1.1; margin-bottom: 20px; }
+    .featured-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(28px, 3vw, 44px); letter-spacing: -0.8px; line-height: 1.1; margin-bottom: 20px; }
     .featured-title em { font-style: italic; color: var(--teal); }
     .featured-excerpt { font-size: 15px; font-weight: 300; line-height: 1.8; color: var(--ink-light); margin-bottom: 32px; }
     .featured-meta { display: flex; align-items: center; gap: 16px; margin-bottom: 32px; flex-wrap: wrap; }
@@ -63,7 +63,7 @@
     .live-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--teal); flex-shrink: 0; }
     .articles-section { padding: 64px; }
     .articles-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 40px; }
-    .articles-section-title { font-family: 'Cormorant Garant', serif; font-size: 28px; letter-spacing: -0.5px; color: var(--ink); }
+    .articles-section-title { font-family: 'Cormorant Garamond', serif; font-size: 28px; letter-spacing: -0.5px; color: var(--ink); }
     .articles-section-title em { font-style: italic; color: var(--teal); }
     .see-all { font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-faint); background: none; border: none; cursor: pointer; }
     .articles-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--border); }
@@ -75,7 +75,7 @@
     .article-img-emoji { font-size: 48px; }
     .article-cat-pill { position: absolute; bottom: 14px; left: 14px; font-family: 'DM Mono', monospace; font-size: 8px; letter-spacing: 0.12em; text-transform: uppercase; padding: 4px 10px; z-index: 2; color: var(--white); }
     .article-body { padding: 28px; }
-    .article-title { font-family: 'Cormorant Garant', serif; font-size: 20px; letter-spacing: -0.3px; line-height: 1.2; color: var(--ink); margin-bottom: 10px; }
+    .article-title { font-family: 'Cormorant Garamond', serif; font-size: 20px; letter-spacing: -0.3px; line-height: 1.2; color: var(--ink); margin-bottom: 10px; }
     .article-excerpt { font-size: 13px; font-weight: 300; line-height: 1.7; color: var(--ink-light); margin-bottom: 20px; }
     .article-footer { display: flex; align-items: center; justify-content: space-between; padding-top: 16px; border-top: 1px solid var(--border); }
     .article-meta-sm { font-family: 'DM Mono', monospace; font-size: 9px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-faint); }
@@ -91,18 +91,18 @@
     .pill-brand { background: var(--accent); }
     .pill-sleep { background: #2d4a5a; }
     .topics-section { padding: 64px; background: var(--off-white); border-bottom: 1px solid var(--border); }
-    .topics-title { font-family: 'Cormorant Garant', serif; font-size: 28px; letter-spacing: -0.5px; margin-bottom: 32px; }
+    .topics-title { font-family: 'Cormorant Garamond', serif; font-size: 28px; letter-spacing: -0.5px; margin-bottom: 32px; }
     .topics-title em { font-style: italic; color: var(--teal); }
     .topics-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
     .topic-item { padding: 24px; background: var(--white); border: 1px solid var(--border); cursor: pointer; transition: border-color 0.2s; }
     .topic-item:hover { border-color: var(--teal); }
     .topic-icon { font-size: 24px; margin-bottom: 12px; }
-    .topic-name { font-family: 'Cormorant Garant', serif; font-size: 16px; color: var(--ink); margin-bottom: 6px; }
+    .topic-name { font-family: 'Cormorant Garamond', serif; font-size: 16px; color: var(--ink); margin-bottom: 6px; }
     .topic-count { font-family: 'DM Mono', monospace; font-size: 9px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-faint); }
     .newsletter-strip { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
     .newsletter-left { padding: 64px; background: var(--teal); }
     .newsletter-eyebrow { font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; color: rgba(255,255,255,0.5); margin-bottom: 16px; }
-    .newsletter-title { font-family: 'Cormorant Garant', serif; font-size: 34px; letter-spacing: -0.5px; line-height: 1.15; color: var(--white); margin-bottom: 12px; }
+    .newsletter-title { font-family: 'Cormorant Garamond', serif; font-size: 34px; letter-spacing: -0.5px; line-height: 1.15; color: var(--white); margin-bottom: 12px; }
     .newsletter-title em { font-style: italic; }
     .newsletter-sub { font-size: 14px; font-weight: 300; color: rgba(255,255,255,0.6); line-height: 1.7; margin-bottom: 32px; }
     .newsletter-form { display: flex; }
@@ -117,7 +117,7 @@
     .perk-title { font-size: 13px; font-weight: 500; color: var(--ink); margin-bottom: 3px; }
     .perk-desc { font-size: 12px; font-weight: 300; color: var(--ink-faint); line-height: 1.5; }
     footer { background: var(--ink); padding: 56px 64px; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 44px; }
-    .footer-logo { font-family: 'Cormorant Garant', serif; font-size: 20px; color: var(--white); margin-bottom: 14px; }
+    .footer-logo { font-family: 'Cormorant Garamond', serif; font-size: 20px; color: var(--white); margin-bottom: 14px; }
     .footer-logo span { color: var(--teal-light); }
     .footer-tagline { font-size: 13px; font-weight: 300; line-height: 1.7; color: rgba(255,255,255,0.3); max-width: 240px; }
     .footer-col-title { font-family: 'DM Mono', monospace; font-size: 9px; letter-spacing: 0.16em; text-transform: uppercase; color: rgba(255,255,255,0.22); margin-bottom: 18px; }
@@ -186,6 +186,39 @@
       footer { padding: 48px 40px; grid-template-columns: 1fr 1fr; }
       .footer-bottom { padding: 16px 40px; }
     }
+
+    /* Editorial covers (Nov 2026): typographic or single-photo covers, one tint per topic */
+    .articles-grid { grid-template-columns: repeat(4, 1fr); gap: 48px 24px; background: transparent; container-type: inline-size; }
+    .article-card.nc { background: transparent; border-top: none; }
+    .article-card.nc:hover { background: transparent; }
+    .article-card.nc:hover .cv { opacity: 0.92; }
+    .cv { aspect-ratio: 4 / 5; position: relative; display: flex; align-items: center; justify-content: center; overflow: hidden; transition: opacity 0.2s; }
+    .cv-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .cv-lab { position: absolute; top: 22px; left: 24px; font-family: 'DM Mono', monospace; font-size: 9px; letter-spacing: 0.16em; text-transform: uppercase; opacity: 0.7; }
+    .cv-wr { position: absolute; bottom: 22px; left: 24px; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 13px; opacity: 0.6; }
+    .cv-no { position: absolute; bottom: 22px; right: 24px; font-family: 'DM Mono', monospace; font-size: 9px; letter-spacing: 0.14em; opacity: 0.55; }
+    .cv-sub { font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 38px; line-height: 1.02; letter-spacing: -0.8px; text-align: center; padding: 0 24px; }
+    .cv-sub em { font-style: italic; }
+    .t-sage { background: #D6E3D4; color: #2F3D2C; } .t-cream { background: #F2F0EB; color: #1A1A18; } .t-sand { background: #EADFD0; color: #3A2E20; }
+    .t-green { background: #4F6B4A; color: #F2F0EB; } .t-tan { background: #C8A882; color: #1A1A18; } .t-ink { background: #1A1A18; color: #FAFAF8; }
+    .article-card.wide { grid-column: span 2; }
+    .article-card.wide .cv { aspect-ratio: auto; height: calc((100vw - 200px) / 4 * 1.25); height: calc((100cqw - 72px) / 4 * 1.25); }
+    .article-card.wide .cv-sub { font-size: 64px; }
+    .nb { padding: 18px 2px 0; }
+    .nl { font-family: 'DM Mono', monospace; font-size: 9px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--teal); margin-bottom: 8px; }
+    .nb .article-title { font-size: 20px; margin-bottom: 8px; }
+    .article-card.wide .nb .article-title { font-size: 26px; }
+    @media (max-width: 1000px) {
+      .articles-grid { grid-template-columns: repeat(2, 1fr); }
+      .article-card.wide .cv { height: auto; aspect-ratio: 8 / 5; }
+    }
+    @media (max-width: 768px) {
+      .articles-grid { grid-template-columns: 1fr 1fr; gap: 28px 14px; }
+      .cv-sub { font-size: 24px; padding: 0 10px; }
+      .article-card.wide .cv-sub { font-size: 38px; }
+      .cv-lab { top: 12px; left: 12px; font-size: 7px; } .cv-wr { bottom: 12px; left: 12px; font-size: 11px; } .cv-no { bottom: 12px; right: 12px; font-size: 7px; }
+      .nb .article-title { font-size: 16px; } .article-card.wide .nb .article-title { font-size: 22px; }
+    }
   </style>
   <!-- Google Analytics 4 -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-H93DL9R9QJ"></script>
@@ -234,24 +267,24 @@
 
 <div class="cat-nav" id="topicNav"><span style="font-family:'DM Mono',monospace;font-size:10px;letter-spacing:0.1em;text-transform:uppercase;padding:18px 20px;white-space:nowrap;text-decoration:none;color:var(--ink-faint);">Guides by topic:</span><a href="/skin-care-routines.html" style="font-family:'DM Mono',monospace;font-size:10px;letter-spacing:0.1em;text-transform:uppercase;padding:18px 20px;white-space:nowrap;text-decoration:none;color:var(--teal);">Skin Care Routines</a><a href="/at-home-skin-care-devices.html" style="font-family:'DM Mono',monospace;font-size:10px;letter-spacing:0.1em;text-transform:uppercase;padding:18px 20px;white-space:nowrap;text-decoration:none;color:var(--teal);">At-Home Devices</a><a href="/in-office-skin-treatments.html" style="font-family:'DM Mono',monospace;font-size:10px;letter-spacing:0.1em;text-transform:uppercase;padding:18px 20px;white-space:nowrap;text-decoration:none;color:var(--teal);">In-Office Treatments</a><a href="/perimenopause-skin-care.html" style="font-family:'DM Mono',monospace;font-size:10px;letter-spacing:0.1em;text-transform:uppercase;padding:18px 20px;white-space:nowrap;text-decoration:none;color:var(--teal);">Perimenopause Skin</a></div>
 
-<a href="/article-laser-cheat-sheet.html" class="featured-article reveal">
+<a href="/article-jowls-neck-laxity.html" class="featured-article reveal">
   <div class="featured-img">
     <div class="featured-img-inner" style="background:linear-gradient(135deg,#e8dfd0,#c8a882);">
-      <img src="images/products/laser-treatments-compared.jpg" alt="Laser Cheat Sheet" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0;" onerror="this.style.display='none'" />
+      <img src="images/products/article-what-makes-you-look-older.jpg" alt="Jowls and neck laxity after 40" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0;" onerror="this.style.display='none'" />
     </div>
     <div class="featured-cat-pill">In-Office</div>
   </div>
   <div class="featured-content">
     <div class="live-badge"><span class="live-dot"></span>Now Live</div>
     <div class="featured-label">Latest Article</div>
-    <h2 class="featured-title">The laser cheat sheet: <em>every name, what it is and what it targets.</em></h2>
-    <p class="featured-excerpt">Clear + Brilliant, IPL, Vbeam, pico, Moxi, CoolPeel, Fraxel, erbium, Halo and CO2 on one page, with the type of laser, the skin goal and the typical cost.</p>
+    <h2 class="featured-title">Jowls and neck laxity after 40: <em>what helps and what does not.</em></h2>
+    <p class="featured-excerpt">Why the jawline and neck sag, what skin care can and cannot do, and how microneedling, RF microneedling, ultrasound, CO2 laser and surgery compare.</p>
     <div class="featured-meta">
       <span class="meta-author">Katherine Moran</span>
       <div class="meta-sep"></div>
-      <span class="meta-date">November 22, 2026</span>
+      <span class="meta-date">November 28, 2026</span>
       <div class="meta-sep"></div>
-      <span class="meta-read">4 min read</span>
+      <span class="meta-read">7 min read</span>
     </div>
     <span class="read-btn">Read Article →</span>
   </div>
@@ -264,490 +297,303 @@
   </div>
   <div class="articles-grid reveal" id="articlesGrid">
 
-    <a href="/article-itchy-skin-perimenopause.html" class="article-card published" data-cat="routine">
-      <div class="article-img">
-        <img src="images/products/article-itchy-skin-perimenopause.jpg" alt="Itchy Skin in Perimenopause" style="width:100%;height:100%;object-fit:cover;display:block;" />
-        <span class="article-cat-pill pill-routine">Perimenopause</span>
+    <a href="/article-laser-cheat-sheet.html" class="article-card published nc wide" data-cat="routine">
+      <div class="cv t-green" aria-hidden="true"><span class="cv-lab">In-Office</span><span class="cv-sub">The Laser<br><em>Cheat Sheet</em></span><span class="cv-wr">Well Rested</span><span class="cv-no">No. 45</span></div>
+      <div class="nb">
+        <div class="nl">In-Office</div>
+        <div class="article-title">The laser cheat sheet: every name, what it is and what it targets</div>
+        <span class="article-meta-sm">Nov 22 · 4 min</span>
       </div>
-      <div class="article-body">
+    </a>
+
+    <a href="/article-itchy-skin-perimenopause.html" class="article-card published nc" data-cat="routine">
+      <div class="cv t-sand" aria-hidden="true"><span class="cv-lab">Perimenopause</span><span class="cv-sub">Itchy Skin</span><span class="cv-wr">Well Rested</span><span class="cv-no">No. 44</span></div>
+      <div class="nb">
+        <div class="nl">Perimenopause</div>
         <div class="article-title">Itchy skin in perimenopause: why it happens and what helps</div>
-        <p class="article-excerpt">Why skin gets tight, dry and itchy, the shower habits dermatologists suggest, the fragrance free products I reach for, and when to call a doctor.</p>
-        <div class="article-footer">
-          <span class="article-meta-sm">Nov 19 · 7 min</span>
-          <span class="article-read-link">Read →</span>
-        </div>
+        <span class="article-meta-sm">Nov 19 · 7 min</span>
       </div>
     </a>
 
-    <a href="/article-plan-your-skin-treatment-year.html" class="article-card published" data-cat="routine">
-      <div class="article-img">
-        <img src="images/products/article-plan-skin-treatment-year.jpg" alt="How to Plan a Year of Skin Treatments" style="width:100%;height:100%;object-fit:cover;display:block;" />
-        <span class="article-cat-pill pill-routine">In-Office</span>
-      </div>
-      <div class="article-body">
+    <a href="/article-plan-your-skin-treatment-year.html" class="article-card published nc" data-cat="routine">
+      <div class="cv t-green" aria-hidden="true"><span class="cv-lab">In-Office</span><span class="cv-sub">The Treatment<br><em>Year</em></span><span class="cv-wr">Well Rested</span><span class="cv-no">No. 43</span></div>
+      <div class="nb">
+        <div class="nl">In-Office</div>
         <div class="article-title">How to plan a year of skin treatments, without wasting a season</div>
-        <p class="article-excerpt">Which season to book lasers and peels, how much downtime to block, what to pause before and after, how to budget, and a checklist for the consult.</p>
-        <div class="article-footer">
-          <span class="article-meta-sm">Nov 18 · 8 min</span>
-          <span class="article-read-link">Read →</span>
-        </div>
+        <span class="article-meta-sm">Nov 18 · 8 min</span>
       </div>
     </a>
 
-    <a href="/article-skin-care-gift-ideas-women-over-40.html" class="article-card published" data-cat="routine">
-      <div class="article-img">
-        <img src="images/products/article-skin-care-gift-ideas-women-over-40.jpg" alt="Skin Care Gift Ideas for Women Over 40" style="width:100%;height:100%;object-fit:cover;display:block;" />
-        <span class="article-cat-pill pill-routine">Gift Guide</span>
-      </div>
-      <div class="article-body">
+    <a href="/article-skin-care-gift-ideas-women-over-40.html" class="article-card published nc" data-cat="routine">
+      <div class="cv t-tan" aria-hidden="true"><span class="cv-lab">Gift Guide</span><span class="cv-sub">Gift Ideas</span><span class="cv-wr">Well Rested</span><span class="cv-no">No. 42</span></div>
+      <div class="nb">
+        <div class="nl">Gift Guide</div>
         <div class="article-title">Skin care gift ideas for women over 40</div>
-        <p class="article-excerpt">Fifteen gifts at every budget, from a $15 spa set and a silk pillowcase to LED masks, red light and the Augustinus Bader trio, with who each one is for.</p>
-        <div class="article-footer">
-          <span class="article-meta-sm">Nov 11 · 7 min</span>
-          <span class="article-read-link">Read →</span>
-        </div>
+        <span class="article-meta-sm">Nov 11 · 7 min</span>
       </div>
     </a>
 
-    <a href="/article-skincare-advent-calendars-2026.html" class="article-card published" data-cat="routine">
-      <div class="article-img">
-        <img src="images/products/article-skincare-advent-calendars-2026.jpg" alt="Skincare Advent Calendars 2026" style="width:100%;height:100%;object-fit:cover;display:block;" />
-        <span class="article-cat-pill pill-routine">Gift Guide</span>
-      </div>
-      <div class="article-body">
+    <a href="/article-skincare-advent-calendars-2026.html" class="article-card published nc" data-cat="routine">
+      <div class="cv t-tan" aria-hidden="true"><span class="cv-lab">Gift Guide</span><span class="cv-sub">Advent<br><em>Calendars</em></span><span class="cv-wr">Well Rested</span><span class="cv-no">No. 41</span></div>
+      <div class="nb">
+        <div class="nl">Gift Guide</div>
         <div class="article-title">Skincare advent calendars worth it in 2026</div>
-        <p class="article-excerpt">Seven calendars I would buy or give this year, from a $20 budget pick to Dermstore, Liberty and Augustinus Bader.</p>
-        <div class="article-footer">
-          <span class="article-meta-sm">Nov 4 · 6 min</span>
-          <span class="article-read-link">Read →</span>
-        </div>
+        <span class="article-meta-sm">Nov 4 · 6 min</span>
       </div>
     </a>
 
-    <a href="/article-skincare-drawer-audit.html" class="article-card published" data-cat="routine">
-      <div class="article-img">
-        <img src="images/products/article-skincare-drawer-audit.jpg" alt="The Skincare Drawer Audit" style="width:100%;height:100%;object-fit:cover;display:block;" />
-        <span class="article-cat-pill pill-routine">Routine Guide</span>
-      </div>
-      <div class="article-body">
+    <a href="/article-skincare-drawer-audit.html" class="article-card published nc" data-cat="routine">
+      <div class="cv t-sage" aria-hidden="true"><span class="cv-lab">Routines</span><span class="cv-sub">The Drawer<br><em>Audit</em></span><span class="cv-wr">Well Rested</span><span class="cv-no">No. 40</span></div>
+      <div class="nb">
+        <div class="nl">Routines</div>
         <div class="article-title">The skincare drawer audit: what to keep, what to toss</div>
-        <p class="article-excerpt">How to check what has expired, pick your five essentials, give leftovers a job, and know what not to use on the same night.</p>
-        <div class="article-footer">
-          <span class="article-meta-sm">Oct 28 · 8 min</span>
-          <span class="article-read-link">Read →</span>
-        </div>
+        <span class="article-meta-sm">Oct 28 · 8 min</span>
       </div>
     </a>
 
-    <a href="/article-laser-treatments.html" class="article-card published" data-cat="routine">
-      <div class="article-img">
-        <img src="images/products/article-laser-treatments.jpg" alt="Laser Treatments Compared" style="width:100%;height:100%;object-fit:cover;display:block;" />
-        <span class="article-cat-pill pill-routine">In-Office</span>
-      </div>
-      <div class="article-body">
+    <a href="/article-laser-treatments.html" class="article-card published nc" data-cat="routine">
+      <div class="cv cv-photo"><img src="images/products/article-laser-treatments.jpg" alt="Laser Treatments Compared" loading="lazy" /></div>
+      <div class="nb">
+        <div class="nl">In-Office</div>
         <div class="article-title">Laser treatments compared, from gentlest to strongest</div>
-        <p class="article-excerpt">Clear + Brilliant, IPL, Moxi, CoolPeel, Fraxel, Halo and CO2 side by side, with downtime, sessions, typical cost, and which ones to skip if you have melasma.</p>
-        <div class="article-footer">
-          <span class="article-meta-sm">Oct 23 · 9 min</span>
-          <span class="article-read-link">Read →</span>
-        </div>
+        <span class="article-meta-sm">Oct 23 · 9 min</span>
       </div>
     </a>
 
-    <a href="/article-pdgf-after-microneedling.html" class="article-card published" data-cat="ingredient">
-      <div class="article-img">
-        <img src="images/products/growth-factor-serums-plated-skinmedica-bioeffect.jpg" alt="PDGF After Microneedling and Laser" style="width:100%;height:100%;object-fit:cover;display:block;" onerror="this.style.display='none'" />
-        <span class="article-cat-pill pill-sleep">Ingredient Truth</span>
-      </div>
-      <div class="article-body">
+    <a href="/article-pdgf-after-microneedling.html" class="article-card published nc" data-cat="ingredient">
+      <div class="cv t-green" aria-hidden="true"><span class="cv-lab">In-Office</span><span class="cv-sub">PDGF</span><span class="cv-wr">Well Rested</span><span class="cv-no">No. 38</span></div>
+      <div class="nb">
+        <div class="nl">In-Office</div>
         <div class="article-title">PDGF after microneedling and laser: what the research shows</div>
-        <p class="article-excerpt">PRP, growth factor serums, platelet extract and exosomes compared, the PDGF vs PDRN mix-up, and the safety question to ask before you buy.</p>
-        <div class="article-footer">
-          <span class="article-meta-sm">Oct 19 · 10 min</span>
-          <span class="article-read-link">Read →</span>
-        </div>
+        <span class="article-meta-sm">Oct 19 · 10 min</span>
       </div>
     </a>
 
-    <a href="/article-body-care-midlife.html" class="article-card published" data-cat="routine">
-      <div class="article-img">
-        <img src="images/products/article-body-care-midlife.jpg" alt="The Body Care Routine for Midlife Skin" style="width:100%;height:100%;object-fit:cover;display:block;" onerror="this.style.display='none'" />
-        <span class="article-cat-pill pill-routine">The Body Edit</span>
-      </div>
-      <div class="article-body">
+    <a href="/article-body-care-midlife.html" class="article-card published nc" data-cat="routine">
+      <div class="cv cv-photo"><img src="images/products/article-body-care-midlife.jpg" alt="The Body Care Routine for Midlife Skin" loading="lazy" /></div>
+      <div class="nb">
+        <div class="nl">Routines</div>
         <div class="article-title">The body care routine I rebuilt in my late 40s</div>
-        <p class="article-excerpt">Why body skin ages differently, the daily minimum, the weekly layer, the targeted treatments, and the hands and décolletage conversation nobody is having.</p>
-        <div class="article-footer">
-          <span class="article-meta-sm">Oct 13 · 11 min</span>
-          <span class="article-read-link">Read →</span>
-        </div>
+        <span class="article-meta-sm">Oct 13 · 11 min</span>
       </div>
     </a>
-    <a href="/article-peel-menu.html" class="article-card published" data-cat="ingredient">
-      <div class="article-img">
-        <img src="images/products/article-peel-menu.jpg" alt="The Peel Menu: Chemical Peels Explained" style="width:100%;height:100%;object-fit:cover;display:block;" onerror="this.style.display='none'" />
-        <span class="article-cat-pill pill-sleep">Ingredient Truth</span>
-      </div>
-      <div class="article-body">
+    <a href="/article-peel-menu.html" class="article-card published nc wide" data-cat="ingredient">
+      <div class="cv t-green" aria-hidden="true"><span class="cv-lab">In-Office</span><span class="cv-sub">The Peel<br><em>Menu</em></span><span class="cv-wr">Well Rested</span><span class="cv-no">No. 36</span></div>
+      <div class="nb">
+        <div class="nl">In-Office</div>
         <div class="article-title">The peel menu: chemical peels from daily-gentle to once-a-year</div>
-        <p class="article-excerpt">Every chemical peel ranked by strength. What each acid does, who it's for, which belong at home, and the perimenopause adjustment to make.</p>
-        <div class="article-footer">
-          <span class="article-meta-sm">Oct 7 · 12 min</span>
-          <span class="article-read-link">Read →</span>
-        </div>
+        <span class="article-meta-sm">Oct 7 · 12 min</span>
       </div>
     </a>
 
-    <a href="/article-peptides-growth-factors-exosomes.html" class="article-card published" data-cat="ingredient">
-      <div class="article-img">
-        <img src="images/products/article-peptides-growth-factors-exosomes.jpg" alt="Peptides, Growth Factors, and Exosomes for Midlife Skin" style="width:100%;height:100%;object-fit:cover;display:block;" onerror="this.style.display='none'" />
-        <span class="article-cat-pill pill-sleep">Ingredient Truth</span>
-      </div>
-      <div class="article-body">
+    <a href="/article-peptides-growth-factors-exosomes.html" class="article-card published nc" data-cat="ingredient">
+      <div class="cv cv-photo"><img src="images/products/article-peptides-growth-factors-exosomes.jpg" alt="Peptides, Growth Factors, and Exosomes for Midlife Skin" loading="lazy" /></div>
+      <div class="nb">
+        <div class="nl">Ingredients</div>
         <div class="article-title">Peptides, growth factors, and exosomes for midlife skin</div>
-        <p class="article-excerpt">What they do, where they fit, and whether they earn the price. Plated vs INVO Aesthetics comparison and tier picks across all three categories.</p>
-        <div class="article-footer">
-          <span class="article-meta-sm">Sep 30 · 12 min</span>
-          <span class="article-read-link">Read →</span>
-        </div>
+        <span class="article-meta-sm">Sep 30 · 12 min</span>
       </div>
     </a>
 
-    <a href="/article-bemotrizinol.html" class="article-card published" data-cat="ingredient">
-      <div class="article-img">
-        <img src="images/products/article-bemotrizinol.jpg" alt="Bemotrizinol in the US: The New FDA-Approved Sunscreen Filter" style="width:100%;height:100%;object-fit:cover;display:block;" onerror="this.style.display='none'" />
-        <span class="article-cat-pill pill-sleep">Ingredient Truth</span>
-      </div>
-      <div class="article-body">
+    <a href="/article-bemotrizinol.html" class="article-card published nc" data-cat="ingredient">
+      <div class="cv cv-photo"><img src="images/products/article-bemotrizinol.jpg" alt="Bemotrizinol in the US: The New FDA-Approved Sunscreen Filter" loading="lazy" /></div>
+      <div class="nb">
+        <div class="nl">Ingredients</div>
         <div class="article-title">Bemotrizinol in the US: the new FDA-approved sunscreen filter</div>
-        <p class="article-excerpt">The first new US sunscreen filter in 25+ years. The two products on shelves now (Ultra Violette and Neutrogena) and what is coming.</p>
-        <div class="article-footer">
-          <span class="article-meta-sm">Sep 22 · 12 min</span>
-          <span class="article-read-link">Read →</span>
-        </div>
+        <span class="article-meta-sm">Sep 22 · 12 min</span>
       </div>
     </a>
 
-    <a href="/article-fermented-skincare.html" class="article-card published" data-cat="ingredient">
-      <div class="article-img">
-        <img src="images/products/article-fermented-skincare.jpg" alt="Fermented Skincare in Midlife" style="width:100%;height:100%;object-fit:cover;display:block;" onerror="this.style.display='none'" />
-        <span class="article-cat-pill pill-sleep">Ingredient Truth</span>
-      </div>
-      <div class="article-body">
+    <a href="/article-fermented-skincare.html" class="article-card published nc" data-cat="ingredient">
+      <div class="cv t-cream" aria-hidden="true"><span class="cv-lab">Ingredients</span><span class="cv-sub">Ferments</span><span class="cv-wr">Well Rested</span><span class="cv-no">No. 33</span></div>
+      <div class="nb">
+        <div class="nl">Ingredients</div>
         <div class="article-title">Fermented skincare in midlife: what I'm learning</div>
-        <p class="article-excerpt">The K-beauty lineage, the gut-skin axis, and 7 products worth considering at every tier from $17 to $185.</p>
-        <div class="article-footer">
-          <span class="article-meta-sm">Sep 22 · 13 min</span>
-          <span class="article-read-link">Read →</span>
-        </div>
+        <span class="article-meta-sm">Sep 22 · 13 min</span>
       </div>
     </a>
 
-    <a href="/article-kakadu-plum.html" class="article-card published" data-cat="ingredient">
-      <div class="article-img">
-        <img src="images/products/article-kakadu-plum.jpg" alt="Kakadu Plum in Skincare: What I'm Learning" style="width:100%;height:100%;object-fit:cover;display:block;" onerror="this.style.display='none'" />
-        <span class="article-cat-pill pill-sleep">Ingredient Truth</span>
-      </div>
-      <div class="article-body">
+    <a href="/article-kakadu-plum.html" class="article-card published nc" data-cat="ingredient">
+      <div class="cv t-cream" aria-hidden="true"><span class="cv-lab">Ingredients</span><span class="cv-sub">Kakadu<br><em>Plum</em></span><span class="cv-wr">Well Rested</span><span class="cv-no">No. 32</span></div>
+      <div class="nb">
+        <div class="nl">Ingredients</div>
         <div class="article-title">Kakadu plum in skincare: what I'm learning</div>
-        <p class="article-excerpt">The chemistry behind the world's highest-vitamin-C fruit, the sourcing question beauty press is not asking, and the products I want to try.</p>
-        <div class="article-footer">
-          <span class="article-meta-sm">Sep 3 · 11 min</span>
-          <span class="article-read-link">Read →</span>
-        </div>
+        <span class="article-meta-sm">Sep 3 · 11 min</span>
       </div>
     </a>
 
-    <a href="/article-fall-skincare-reset.html" class="article-card published" data-cat="seasonal">
-      <div class="article-img">
-        <img src="images/products/article-fall-skincare-reset.jpg" alt="The Fall Skincare Reset for Midlife Skin" style="width:100%;height:100%;object-fit:cover;display:block;" onerror="this.style.display='none'" />
-        <span class="article-cat-pill pill-sleep">Seasonal Guide</span>
-      </div>
-      <div class="article-body">
+    <a href="/article-fall-skincare-reset.html" class="article-card published nc wide" data-cat="seasonal">
+      <div class="cv t-sage" aria-hidden="true"><span class="cv-lab">Routines</span><span class="cv-sub">The Fall<br><em>Reset</em></span><span class="cv-wr">Well Rested</span><span class="cv-no">No. 31</span></div>
+      <div class="nb">
+        <div class="nl">Routines</div>
         <div class="article-title">The fall skincare reset for midlife skin</div>
-        <p class="article-excerpt">6 swaps worth making, 3 things to keep the same, and the in-office reset (Botox, IPL, CO2) fall is the right window for.</p>
-        <div class="article-footer">
-          <span class="article-meta-sm">Sep 8 · 15 min</span>
-          <span class="article-read-link">Read →</span>
-        </div>
+        <span class="article-meta-sm">Sep 8 · 15 min</span>
       </div>
     </a>
 
-    <a href="/article-azelaic-acid.html" class="article-card published" data-cat="ingredient">
-      <div class="article-img">
-        <img src="images/products/article-azelaic-acid.jpg" alt="Azelaic Acid for Rosacea, Melasma & Hyperpigmentation" style="width:100%;height:100%;object-fit:cover;display:block;" onerror="this.style.display='none'" />
-        <span class="article-cat-pill pill-sleep">Ingredient Truth</span>
-      </div>
-      <div class="article-body">
+    <a href="/article-azelaic-acid.html" class="article-card published nc" data-cat="ingredient">
+      <div class="cv cv-photo"><img src="images/products/article-azelaic-acid.jpg" alt="Azelaic Acid for Rosacea, Melasma & Hyperpigmentation" loading="lazy" /></div>
+      <div class="nb">
+        <div class="nl">Ingredients</div>
         <div class="article-title">Azelaic acid: the ingredient that does four jobs at once</div>
-        <p class="article-excerpt">Treats rosacea, melasma, hyperpigmentation, and adult acne. I use 15% on my own rosacea-prone skin.</p>
-        <div class="article-footer">
-          <span class="article-meta-sm">Jul 21 · 13 min</span>
-          <span class="article-read-link">Read →</span>
-        </div>
+        <span class="article-meta-sm">Jul 21 · 13 min</span>
       </div>
     </a>
 
-    <a href="/article-retinaldehyde.html" class="article-card published" data-cat="ingredient">
-      <div class="article-img">
-        <img src="images/products/article-retinaldehyde.jpg" alt="Retinaldehyde vs Retinol vs Tretinoin: The Full Guide" style="width:100%;height:100%;object-fit:cover;display:block;" onerror="this.style.display='none'" />
-        <span class="article-cat-pill pill-sleep">Ingredient Truth</span>
-      </div>
-      <div class="article-body">
+    <a href="/article-retinaldehyde.html" class="article-card published nc" data-cat="ingredient">
+      <div class="cv t-cream" aria-hidden="true"><span class="cv-lab">Ingredients</span><span class="cv-sub">Retinaldehyde</span><span class="cv-wr">Well Rested</span><span class="cv-no">No. 29</span></div>
+      <div class="nb">
+        <div class="nl">Ingredients</div>
         <div class="article-title">Retinaldehyde vs retinol vs tretinoin: the full guide</div>
-        <p class="article-excerpt">The retinoid that sits between the drugstore option and the prescription. Faster than retinol, gentler than tretinoin.</p>
-        <div class="article-footer">
-          <span class="article-meta-sm">Jul 14 · 12 min</span>
-          <span class="article-read-link">Read →</span>
-        </div>
+        <span class="article-meta-sm">Jul 14 · 12 min</span>
       </div>
     </a>
 
-    <a href="/article-what-makes-you-look-older.html" class="article-card published" data-cat="ingredient">
-      <div class="article-img">
-        <img src="images/products/article-what-makes-you-look-older.jpg" alt="10 Things That Are Making You Look Older" style="width:100%;height:100%;object-fit:cover;display:block;" onerror="this.style.display='none'" />
-        <span class="article-cat-pill pill-sleep">Aging Wellness</span>
-      </div>
-      <div class="article-body">
+    <a href="/article-what-makes-you-look-older.html" class="article-card published nc" data-cat="ingredient">
+      <div class="cv cv-photo"><img src="images/products/article-what-makes-you-look-older.jpg" alt="10 Things That Are Making You Look Older" loading="lazy" /></div>
+      <div class="nb">
+        <div class="nl">Perimenopause</div>
         <div class="article-title">10 things that are making you look older</div>
-        <p class="article-excerpt">The chemistry-honest audit: skincare mistakes, lifestyle factors, and cosmetic choices that age you. Plus the fix for each.</p>
-        <div class="article-footer">
-          <span class="article-meta-sm">Jul 8 · 12 min</span>
-          <span class="article-read-link">Read →</span>
-        </div>
+        <span class="article-meta-sm">Jul 8 · 12 min</span>
       </div>
     </a>
 
-    <a href="/article-red-light-truth.html" class="article-card published" data-cat="ingredient">
-      <div class="article-img">
-        <img src="images/products/article-red-light-truth.jpg" alt="Red Light Truth: Which LED Masks Actually Have the Science" style="width:100%;height:100%;object-fit:cover;display:block;" onerror="this.style.display='none'" />
-        <span class="article-cat-pill pill-sleep">Ingredient Truth</span>
-      </div>
-      <div class="article-body">
+    <a href="/article-red-light-truth.html" class="article-card published nc" data-cat="ingredient">
+      <div class="cv t-ink" aria-hidden="true"><span class="cv-lab">Devices</span><span class="cv-sub">Red Light</span><span class="cv-wr">Well Rested</span><span class="cv-no">No. 27</span></div>
+      <div class="nb">
+        <div class="nl">Devices</div>
         <div class="article-title">Red Light Truth: which LED masks actually have the science</div>
-        <p class="article-excerpt">The chemistry behind photobiomodulation, the four numbers that decide if a mask works, and six real devices scored against the evidence.</p>
-        <div class="article-footer">
-          <span class="article-meta-sm">Jun 24 · 14 min</span>
-          <span class="article-read-link">Read →</span>
-        </div>
+        <span class="article-meta-sm">Jun 24 · 14 min</span>
       </div>
     </a>
 
-    <a href="/article-pigmentation-stack.html" class="article-card published" data-cat="ingredient">
-      <div class="article-img">
-        <img src="images/products/article-pigmentation-stack.jpg" alt="The Pigmentation Stack: 5 Layers That Fade Dark Spots" style="width:100%;height:100%;object-fit:cover;display:block;" onerror="this.style.display='none'" />
-        <span class="article-cat-pill pill-sleep">The Stack Series</span>
-      </div>
-      <div class="article-body">
+    <a href="/article-pigmentation-stack.html" class="article-card published nc" data-cat="ingredient">
+      <div class="cv cv-photo"><img src="images/products/article-pigmentation-stack.jpg" alt="The Pigmentation Stack: 5 Layers That Fade Dark Spots" loading="lazy" /></div>
+      <div class="nb">
+        <div class="nl">Routines</div>
         <div class="article-title">The Pigmentation Stack: 5 layers that fade dark spots</div>
-        <p class="article-excerpt">Arbutin, retinoids, SPF, procedures, diet. The second piece in The Stack series. A five-layer framework for the pigmentation midlife is amplifying.</p>
-        <div class="article-footer">
-          <span class="article-meta-sm">Jun 23 · 13 min</span>
-          <span class="article-read-link">Read →</span>
-        </div>
+        <span class="article-meta-sm">Jun 23 · 13 min</span>
       </div>
     </a>
 
-    <a href="/article-perimenopause-stack.html" class="article-card published" data-cat="ingredient">
-      <div class="article-img">
-        <img src="images/products/article-perimenopause-stack.jpg" alt="The Perimenopause Stack: 6 Layers That Actually Work" style="width:100%;height:100%;object-fit:cover;display:block;" onerror="this.style.display='none'" />
-        <span class="article-cat-pill pill-sleep">The Stack Series</span>
-      </div>
-      <div class="article-body">
+    <a href="/article-perimenopause-stack.html" class="article-card published nc" data-cat="ingredient">
+      <div class="cv t-sand" aria-hidden="true"><span class="cv-lab">Perimenopause</span><span class="cv-sub">The Perimenopause<br><em>Stack</em></span><span class="cv-wr">Well Rested</span><span class="cv-no">No. 25</span></div>
+      <div class="nb">
+        <div class="nl">Perimenopause</div>
         <div class="article-title">The Perimenopause Stack: 6 layers that actually work</div>
-        <p class="article-excerpt">The first piece in the new Stack series. Skincare, diet, sleep, hormones, supplements, procedures. The framework for skin in midlife.</p>
-        <div class="article-footer">
-          <span class="article-meta-sm">Jun 16 · 13 min</span>
-          <span class="article-read-link">Read →</span>
-        </div>
+        <span class="article-meta-sm">Jun 16 · 13 min</span>
       </div>
     </a>
 
-    <a href="/article-hydrogen-water-skin.html" class="article-card published" data-cat="ingredient">
-      <div class="article-img">
-        <img src="images/products/article-hydrogen-water-skin.jpg" alt="Hydrogen Water for Skin: What the Research Actually Shows" style="width:100%;height:100%;object-fit:cover;display:block;" />
-        <span class="article-cat-pill pill-sleep">Ingredient Truth</span>
-      </div>
-      <div class="article-body">
+    <a href="/article-hydrogen-water-skin.html" class="article-card published nc" data-cat="ingredient">
+      <div class="cv t-cream" aria-hidden="true"><span class="cv-lab">Ingredients</span><span class="cv-sub">Hydrogen<br><em>Water</em></span><span class="cv-wr">Well Rested</span><span class="cv-no">No. 24</span></div>
+      <div class="nb">
+        <div class="nl">Ingredients</div>
         <div class="article-title">Hydrogen water for skin: what the research actually shows</div>
-        <p class="article-excerpt">Molecular hydrogen is everywhere in longevity conversations. Here's what the published research actually shows and what's overstated.</p>
-        <div class="article-footer">
-          <span class="article-meta-sm">Jun 3 · 12 min</span>
-          <span class="article-read-link">Read →</span>
-        </div>
+        <span class="article-meta-sm">Jun 3 · 12 min</span>
       </div>
     </a>
 
-    <a href="/article-perimenopause-skin-changes.html" class="article-card published" data-cat="ingredient">
-      <div class="article-img">
-        <img src="images/products/article-perimenopause.png" alt="Why Your Skincare Stopped Working in Perimenopause" style="width:100%;height:100%;object-fit:cover;display:block;" />
-        <span class="article-cat-pill pill-sleep">Perimenopause Reality</span>
-      </div>
-      <div class="article-body">
-        <div class="live-badge"><span class="live-dot"></span>Now Live</div>
+    <a href="/article-perimenopause-skin-changes.html" class="article-card published nc" data-cat="ingredient">
+      <div class="cv t-sand" aria-hidden="true"><span class="cv-lab">Perimenopause</span><span class="cv-sub">Skin<br><em>Changes</em></span><span class="cv-wr">Well Rested</span><span class="cv-no">No. 23</span></div>
+      <div class="nb">
+        <div class="nl">Perimenopause</div>
         <div class="article-title">Why your skincare stopped working in perimenopause</div>
-        <p class="article-excerpt">The five physiological changes that quietly break your routine, why familiar products stop performing, and the specific swaps that work.</p>
-        <div class="article-footer">
-          <span class="article-meta-sm">May 31 · 11 min</span>
-          <span class="article-read-link">Read →</span>
-        </div>
+        <span class="article-meta-sm">May 31 · 11 min</span>
       </div>
     </a>
 
-    <a href="/article-ingredients-after-45.html" class="article-card published" data-cat="ingredient">
-      <div class="article-img">
-        <img src="images/products/article-ingredients-after-45.png" alt="5 Skincare Ingredients Worth Paying For After 45" style="width:100%;height:100%;object-fit:cover;display:block;" />
-        <span class="article-cat-pill pill-sleep">Ingredient Truth</span>
-      </div>
-      <div class="article-body">
-        <div class="live-badge"><span class="live-dot"></span>Now Live</div>
+    <a href="/article-ingredients-after-45.html" class="article-card published nc wide" data-cat="ingredient">
+      <div class="cv t-cream" aria-hidden="true"><span class="cv-lab">Ingredients</span><span class="cv-sub">Ingredients<br><em>After 45</em></span><span class="cv-wr">Well Rested</span><span class="cv-no">No. 22</span></div>
+      <div class="nb">
+        <div class="nl">Ingredients</div>
         <div class="article-title">5 skincare ingredients worth paying for after 45 (and 3 that don't)</div>
-        <p class="article-excerpt">The only five actives with real research behind them, plus the three product categories that do nothing no matter what they cost.</p>
-        <div class="article-footer">
-          <span class="article-meta-sm">May 26 · 10 min</span>
-          <span class="article-read-link">Read →</span>
-        </div>
+        <span class="article-meta-sm">May 26 · 10 min</span>
       </div>
     </a>
 
-    <a href="/article-foods-for-skin.html" class="article-card published" data-cat="ingredient">
-      <div class="article-img">
-        <img src="images/products/Glowingskin.png" alt="Food is Skincare" style="width:100%;height:100%;object-fit:cover;display:block;" />
-        <span class="article-cat-pill pill-sleep">Nutrition &amp; Skin</span>
-      </div>
-      <div class="article-body">
-        <div class="live-badge"><span class="live-dot"></span>Now Live</div>
+    <a href="/article-foods-for-skin.html" class="article-card published nc" data-cat="ingredient">
+      <div class="cv t-sage" aria-hidden="true"><span class="cv-lab">Routines</span><span class="cv-sub">Foods<br><em>for Skin</em></span><span class="cv-wr">Well Rested</span><span class="cv-no">No. 21</span></div>
+      <div class="nb">
+        <div class="nl">Routines</div>
         <div class="article-title">The best foods for glowing skin: an ingredient-by-ingredient breakdown</div>
-        <p class="article-excerpt">What to eat for collagen, barrier repair, and glow — plus a full day of anti-inflammatory recipes built around the most skin-supportive ingredients.</p>
-        <div class="article-footer">
-          <span class="article-meta-sm">May 18 · 12 min</span>
-          <span class="article-read-link">Read →</span>
-        </div>
+        <span class="article-meta-sm">May 18 · 12 min</span>
       </div>
     </a>
 
-    <a href="/article-ozempic-face.html" class="article-card published" data-cat="ingredient">
-      <div class="article-img">
-        <img src="images/products/editorial-ozempic-flatlay.jpg" alt="Ozempic Face" style="width:100%;height:100%;object-fit:cover;display:block;" />
-        <span class="article-cat-pill pill-sleep">GLP-1 &amp; Skin</span>
-      </div>
-      <div class="article-body">
+    <a href="/article-ozempic-face.html" class="article-card published nc" data-cat="ingredient">
+      <div class="cv t-sand" aria-hidden="true"><span class="cv-lab">Perimenopause</span><span class="cv-sub">GLP-1<br><em>Face</em></span><span class="cv-wr">Well Rested</span><span class="cv-no">No. 20</span></div>
+      <div class="nb">
+        <div class="nl">Perimenopause</div>
         <div class="article-title">Ozempic face: what actually helps and why there's no quick fix</div>
-        <p class="article-excerpt">CO2 laser, Sculptra, microneedling, microcurrent, and skincare, the honest multi-modal toolkit after two years on GLP-1s.</p>
-        <div class="article-footer">
-          <span class="article-meta-sm">May 15 · 14 min</span>
-          <span class="article-read-link">Read →</span>
-        </div>
+        <span class="article-meta-sm">May 15 · 14 min</span>
       </div>
     </a>
 
-    <a href="/article-actives.html" class="article-card published" data-cat="ingredient">
-      <div class="article-img">
-        <img src="images/products/article-actives.png" alt="Active Ingredients" style="width:100%;height:100%;object-fit:cover;display:block;" />
-        <span class="article-cat-pill pill-ingredient">Ingredient Spotlight</span>
-      </div>
-      <div class="article-body">
+    <a href="/article-actives.html" class="article-card published nc" data-cat="ingredient">
+      <div class="cv cv-photo"><img src="images/products/article-actives.png" alt="Active Ingredients" loading="lazy" /></div>
+      <div class="nb">
+        <div class="nl">Ingredients</div>
         <div class="article-title">Why active ingredients are the most important part of your routine</div>
-        <p class="article-excerpt">Retinol, Vitamin C, AHAs, niacinamide, peptides, what they are, how they work, and which ones are worth your money.</p>
-        <div class="article-footer">
-          <span class="article-meta-sm">Mar 5 · 7 min</span>
-          <span class="article-read-link">Read →</span>
-        </div>
+        <span class="article-meta-sm">Mar 5 · 7 min</span>
       </div>
     </a>
 
-    <a href="/article-am-routine.html" class="article-card published" data-cat="routine">
-      <div class="article-img">
-        <img src="images/products/amroutine.png" alt="AM Skincare Routine" style="width:100%;height:100%;object-fit:cover;display:block;" />
-        <span class="article-cat-pill pill-routine">Routine Guide</span>
-      </div>
-      <div class="article-body">
-        <div class="live-badge"><span class="live-dot"></span>Now Live</div>
+    <a href="/article-am-routine.html" class="article-card published nc" data-cat="routine">
+      <div class="cv t-sage" aria-hidden="true"><span class="cv-lab">Routines</span><span class="cv-sub">The AM<br><em>Routine</em></span><span class="cv-wr">Well Rested</span><span class="cv-no">No. 18</span></div>
+      <div class="nb">
+        <div class="nl">Routines</div>
         <div class="article-title">The 5-step AM routine that actually holds up to scrutiny</div>
-        <p class="article-excerpt">We cut through the noise and built a morning routine around the five steps with the strongest clinical evidence behind them.</p>
-        <div class="article-footer">
-          <span class="article-meta-sm">Mar 4 · 6 min</span>
-          <span class="article-read-link">Read →</span>
-        </div>
+        <span class="article-meta-sm">Mar 4 · 6 min</span>
       </div>
     </a>
 
-    <a href="/article-devices.html" class="article-card published" data-cat="routine">
-      <div class="article-img">
-        <img src="images/products/article-devices.png" alt="At-Home Skincare Devices" style="width:100%;height:100%;object-fit:cover;display:block;" />
-        <span class="article-cat-pill pill-routine">Device Guide</span>
-      </div>
-      <div class="article-body">
+    <a href="/article-devices.html" class="article-card published nc wide" data-cat="routine">
+      <div class="cv t-ink" aria-hidden="true"><span class="cv-lab">Devices</span><span class="cv-sub">At-Home<br><em>Devices</em></span><span class="cv-wr">Well Rested</span><span class="cv-no">No. 17</span></div>
+      <div class="nb">
+        <div class="nl">Devices</div>
         <div class="article-title">At-home skincare devices: what actually works</div>
-        <p class="article-excerpt">LED, microcurrent, microneedling, laser — the science behind each technology and which devices are worth the investment.</p>
-        <div class="article-footer">
-          <span class="article-meta-sm">Mar 7 · 9 min</span>
-          <span class="article-read-link">Read →</span>
-        </div>
+        <span class="article-meta-sm">Mar 7 · 9 min</span>
       </div>
     </a>
 
 
 
-    <a href="/article-retinol.html" class="article-card published" data-cat="ingredient">
-      <div class="article-img">
-        <img src="images/products/article-retinol.png" alt="Retinol Guide" style="width:100%;height:100%;object-fit:cover;display:block;" />
-        <span class="article-cat-pill pill-ingredient">Ingredient Spotlight</span>
-      </div>
-      <div class="article-body">
+    <a href="/article-retinol.html" class="article-card published nc" data-cat="ingredient">
+      <div class="cv t-cream" aria-hidden="true"><span class="cv-lab">Ingredients</span><span class="cv-sub">Retinol</span><span class="cv-wr">Well Rested</span><span class="cv-no">No. 16</span></div>
+      <div class="nb">
+        <div class="nl">Ingredients</div>
         <div class="article-title">The truth about retinol — what it does and how to start</div>
-        <p class="article-excerpt">Retinol is the most clinically proven anti-aging ingredient in skincare history. Here's the science, how to start without irritation, and which products to buy.</p>
-        <div class="article-footer">
-          <span class="article-meta-sm">March 2026</span>
-          <span class="article-read-link">Read →</span>
-        </div>
+        <span class="article-meta-sm">March 2026</span>
       </div>
     </a>
 
 
 
-    <a href="/article-post-procedure.html" class="article-card published" data-cat="routine">
-      <div class="article-img">
-        <img src="images/products/article-post-procedure.png" alt="Post Procedure Skincare" style="width:100%;height:100%;object-fit:cover;display:block;" />
-        <span class="article-cat-pill pill-routine">Routine Guide</span>
-      </div>
-      <div class="article-body">
+    <a href="/article-post-procedure.html" class="article-card published nc" data-cat="routine">
+      <div class="cv cv-photo"><img src="images/products/article-post-procedure.png" alt="Post Procedure Skincare" loading="lazy" /></div>
+      <div class="nb">
+        <div class="nl">In-Office</div>
         <div class="article-title">Post-procedure skincare — what to use after microneedling and laser</div>
-        <p class="article-excerpt">What you apply in the 72 hours after a procedure can make or break your results. Here's exactly what to reach for after microneedling and laser.</p>
-        <div class="article-footer">
-          <span class="article-meta-sm">March 2026</span>
-          <span class="article-read-link">Read →</span>
-        </div>
+        <span class="article-meta-sm">March 2026</span>
       </div>
     </a>
 
-    <a href="/article-exosomes.html" class="article-card published" data-cat="ingredient">
-      <div class="article-img">
-        <img src="images/products/article-exosomes-graphic.png" alt="Exosome Serums" style="width:100%;height:100%;object-fit:cover;display:block;" />
-        <span class="article-cat-pill pill-ingredient">Ingredient Deep-Dive</span>
-      </div>
-      <div class="article-body">
+    <a href="/article-exosomes.html" class="article-card published nc" data-cat="ingredient">
+      <div class="cv t-cream" aria-hidden="true"><span class="cv-lab">Ingredients</span><span class="cv-sub">Exosomes</span><span class="cv-wr">Well Rested</span><span class="cv-no">No. 14</span></div>
+      <div class="nb">
+        <div class="nl">Ingredients</div>
         <div class="article-title">Exosomes in skincare — what they are and why they matter</div>
-        <p class="article-excerpt">The science behind one of the most exciting developments in anti-aging skincare — what exosomes do, how they compare to other actives, and whether the products are worth it.</p>
-        <div class="article-footer">
-          <span class="article-meta-sm">March 2026</span>
-          <span class="article-read-link">Read →</span>
-        </div>
+        <span class="article-meta-sm">March 2026</span>
       </div>
     </a>
 
-        <a href="/article-peptides.html" class="article-card published" data-cat="ingredient">
-      <div class="article-img">
-        <img src="images/products/article-peptides.png" alt="Peptides Explained" style="width:100%;height:100%;object-fit:cover;display:block;" />
-        <span class="article-cat-pill pill-ingredient">Ingredient Deep-Dive</span>
-      </div>
-      <div class="article-body">
+        <a href="/article-peptides.html" class="article-card published nc" data-cat="ingredient">
+      <div class="cv t-cream" aria-hidden="true"><span class="cv-lab">Ingredients</span><span class="cv-sub">Peptides</span><span class="cv-wr">Well Rested</span><span class="cv-no">No. 13</span></div>
+      <div class="nb">
+        <div class="nl">Ingredients</div>
         <div class="article-title">Peptides, explained — what they are, how they work, and which ones to use</div>
-        <p class="article-excerpt">Signal peptides, copper peptides, Argireline — a clear breakdown of the four peptide types, how to layer them, and the products worth your money.</p>
-        <div class="article-footer">
-          <span class="article-meta-sm">March 2026</span>
-          <span class="article-read-link">Read →</span>
-        </div>
+        <span class="article-meta-sm">March 2026</span>
       </div>
     </a>
 
@@ -756,186 +602,114 @@
 
 
 
-    <a href="/article-vitamin-c.html" class="article-card published" data-cat="ingredient">
-      <div class="article-img">
-        <img src="images/products/article-vitamin-c.png" alt="Vitamin C Serums" style="width:100%;height:100%;object-fit:cover;display:block;" />
-        <span class="article-cat-pill pill-ingredient">Ingredient Deep-Dive</span>
-      </div>
-      <div class="article-body">
+    <a href="/article-vitamin-c.html" class="article-card published nc" data-cat="ingredient">
+      <div class="cv t-cream" aria-hidden="true"><span class="cv-lab">Ingredients</span><span class="cv-sub">Vitamin C</span><span class="cv-wr">Well Rested</span><span class="cv-no">No. 12</span></div>
+      <div class="nb">
+        <div class="nl">Ingredients</div>
         <div class="article-title">Vitamin C in skincare — what it does and which serums are worth it</div>
-        <p class="article-excerpt">The most clinically studied brightening ingredient available — how it works, why the form matters, and the five serums that earn their place in a serious routine.</p>
-        <div class="article-footer">
-          <span class="article-meta-sm">March 2026</span>
-          <span class="article-read-link">Read →</span>
-        </div>
+        <span class="article-meta-sm">March 2026</span>
       </div>
     </a>
 
-    <a href="/article-sleep-aging.html" class="article-card published" data-cat="sleep">
-      <div class="article-img">
-        <img src="images/products/article-sleep-aging.png" alt="Sleep and Skin Aging" style="width:100%;height:100%;object-fit:cover;display:block;" />
-        <span class="article-cat-pill pill-routine">Sleep & Skin</span>
-      </div>
-      <div class="article-body">
+    <a href="/article-sleep-aging.html" class="article-card published nc" data-cat="sleep">
+      <div class="cv cv-photo"><img src="images/products/article-sleep-aging.png" alt="Sleep and Skin Aging" loading="lazy" /></div>
+      <div class="nb">
+        <div class="nl">Routines</div>
         <div class="article-title">Does sleep actually affect how your skin ages?</div>
-        <p class="article-excerpt">Beauty sleep isn't a myth — it's biology. What your skin is doing every night while you rest, and why the hours between 10pm and 2am may matter more than any serum you own.</p>
-        <div class="article-footer">
-          <span class="article-meta-sm">March 2026</span>
-          <span class="article-read-link">Read →</span>
-        </div>
+        <span class="article-meta-sm">March 2026</span>
       </div>
     </a>
 
-    <a href="/article-pm-routine.html" class="article-card published" data-cat="routine">
-      <div class="article-img">
-        <img src="images/products/pm-skincare.png" alt="PM Skincare Routine" style="width:100%;height:100%;object-fit:cover;display:block;" />
-        <span class="article-cat-pill pill-routine">Routine Guide</span>
-      </div>
-      <div class="article-body">
+    <a href="/article-pm-routine.html" class="article-card published nc" data-cat="routine">
+      <div class="cv t-sage" aria-hidden="true"><span class="cv-lab">Routines</span><span class="cv-sub">The PM<br><em>Routine</em></span><span class="cv-wr">Well Rested</span><span class="cv-no">No. 10</span></div>
+      <div class="nb">
+        <div class="nl">Routines</div>
         <div class="article-title">How to build a PM skincare routine that actually works</div>
-        <p class="article-excerpt">Your nighttime routine is the most powerful skincare investment you can make. A step-by-step guide built around your skin's natural repair cycle — with the science to back it up.</p>
-        <div class="article-footer">
-          <span class="article-meta-sm">March 2026</span>
-          <span class="article-read-link">Read →</span>
-        </div>
+        <span class="article-meta-sm">March 2026</span>
       </div>
     </a>
 
-    <a href="/article-spf-guide.html" class="article-card published" data-cat="routine">
-      <div class="article-img">
-        <img src="images/products/article-spf-guide.png" alt="SPF Guide" style="width:100%;height:100%;object-fit:cover;display:block;" />
-        <span class="article-cat-pill pill-routine">Sun Protection</span>
-      </div>
-      <div class="article-body">
+    <a href="/article-spf-guide.html" class="article-card published nc" data-cat="routine">
+      <div class="cv cv-photo"><img src="images/products/article-spf-guide.png" alt="SPF Guide" loading="lazy" /></div>
+      <div class="nb">
+        <div class="nl">Routines</div>
         <div class="article-title">The best sunscreens for face and body — spring break and beyond</div>
-        <p class="article-excerpt">Mineral vs chemical explained, how to reapply correctly, and the SPF products worth packing — from ISDIN and Supergoop to La Roche-Posay.</p>
-        <div class="article-footer">
-          <span class="article-meta-sm">March 2026</span>
-          <span class="article-read-link">Read →</span>
-        </div>
+        <span class="article-meta-sm">March 2026</span>
       </div>
     </a>
 
-    <a href="/article-perimenopause.html" class="article-card published" data-cat="ingredient">
-      <div class="article-img">
-        <img src="images/products/article-perimenopause.png" alt="Skincare for Perimenopause" style="width:100%;height:100%;object-fit:cover;display:block;" />
-        <span class="article-cat-pill pill-ingredient">Skin & Hormones</span>
-      </div>
-      <div class="article-body">
+    <a href="/article-perimenopause.html" class="article-card published nc wide" data-cat="ingredient">
+      <div class="cv t-sand" aria-hidden="true"><span class="cv-lab">Perimenopause</span><span class="cv-sub">Hormones<br><em>and Skin</em></span><span class="cv-wr">Well Rested</span><span class="cv-no">No. 08</span></div>
+      <div class="nb">
+        <div class="nl">Perimenopause</div>
         <div class="article-title">Skincare for perimenopause — what changes and what actually helps</div>
-        <p class="article-excerpt">Nobody warns you about what perimenopause does to your skin. Here's the honest, science-backed guide to what's happening hormonally — and the routine that responds to it.</p>
-        <div class="article-footer">
-          <span class="article-meta-sm">March 2026</span>
-          <span class="article-read-link">Read →</span>
-        </div>
+        <span class="article-meta-sm">March 2026</span>
       </div>
     </a>
 
-    <a href="/article-crystal-retinal.html" class="article-card published" data-cat="brand">
-      <div class="article-img">
-        <img src="images/products/medik8-crystal-retinal.png" alt="Medik8 Crystal Retinal Review" style="width:100%;height:100%;object-fit:cover;display:block;" />
-        <span class="article-cat-pill pill-brand">Brand Review</span>
-      </div>
-      <div class="article-body">
+    <a href="/article-crystal-retinal.html" class="article-card published nc" data-cat="brand">
+      <div class="cv t-cream" aria-hidden="true"><span class="cv-lab">Ingredients</span><span class="cv-sub">Crystal<br><em>Retinal</em></span><span class="cv-wr">Well Rested</span><span class="cv-no">No. 07</span></div>
+      <div class="nb">
+        <div class="nl">Ingredients</div>
         <div class="article-title">Medik8 Crystal Retinal — a better alternative to tretinoin?</div>
-        <p class="article-excerpt">I tried tretinoin and couldn't tolerate the peeling and redness. Here's how I discovered retinaldehyde — and why Crystal Retinal may be the most important upgrade in a skincare routine.</p>
-        <div class="article-footer">
-          <span class="article-meta-sm">April 2026</span>
-          <span class="article-read-link">Read →</span>
-        </div>
+        <span class="article-meta-sm">April 2026</span>
       </div>
     </a>
 
-    <a href="/article-glp1-skin.html" class="article-card published" data-cat="ingredient">
-      <div class="article-img">
-        <img src="images/products/article-glp1-skin.png" alt="GLP-1 Medications and Your Skin" style="width:100%;height:100%;object-fit:cover;display:block;" />
-        <span class="article-cat-pill pill-ingredient">Skin & Wellness</span>
-      </div>
-      <div class="article-body">
+    <a href="/article-glp1-skin.html" class="article-card published nc" data-cat="ingredient">
+      <div class="cv t-sand" aria-hidden="true"><span class="cv-lab">Perimenopause</span><span class="cv-sub">GLP-1<br><em>Skin</em></span><span class="cv-wr">Well Rested</span><span class="cv-no">No. 06</span></div>
+      <div class="nb">
+        <div class="nl">Perimenopause</div>
         <div class="article-title">GLP-1 medications and your skin — what actually happens and how to respond</div>
-        <p class="article-excerpt">On Ozempic, Wegovy, or Mounjaro? Here's the honest science behind what GLP-1s do to your skin — and the skincare routine that actually responds to it.</p>
-        <div class="article-footer">
-          <span class="article-meta-sm">April 2026</span>
-          <span class="article-read-link">Read →</span>
-        </div>
+        <span class="article-meta-sm">April 2026</span>
       </div>
     </a>
 
-    <a href="/article-body-antiaging.html" class="article-card published" data-cat="routine">
-      <div class="article-img">
-        <img src="images/products/article-body-antiaging.png" alt="Anti-Aging Body Care" style="width:100%;height:100%;object-fit:cover;display:block;" />
-        <span class="article-cat-pill pill-routine">Body Care</span>
-      </div>
-      <div class="article-body">
+    <a href="/article-body-antiaging.html" class="article-card published nc" data-cat="routine">
+      <div class="cv cv-photo"><img src="images/products/article-body-antiaging.png" alt="Anti-Aging Body Care" loading="lazy" /></div>
+      <div class="nb">
+        <div class="nl">Routines</div>
         <div class="article-title">Your body is aging too — the retinol, vitamin C, and exfoliation routine that actually works</div>
-        <p class="article-excerpt">The crepiness on your knees, the lines across your chest, the laxity on your legs respond to the same actives as your face. Here's the exact routine, the products that held up, and what to realistically expect.</p>
-        <div class="article-footer">
-          <span class="article-meta-sm">April 2026</span>
-          <span class="article-read-link">Read →</span>
-        </div>
+        <span class="article-meta-sm">April 2026</span>
       </div>
     </a>
 
-    <a href="/article-copper-peptides.html" class="article-card published" data-cat="ingredient">
-      <div class="article-img">
-        <img src="images/products/article-copper-peptides.png" alt="Copper Peptides in Skincare" style="width:100%;height:100%;object-fit:cover;display:block;" />
-        <span class="article-cat-pill pill-ingredient">Ingredient Deep Dive</span>
-      </div>
-      <div class="article-body">
+    <a href="/article-copper-peptides.html" class="article-card published nc" data-cat="ingredient">
+      <div class="cv cv-photo"><img src="images/products/article-copper-peptides.png" alt="Copper Peptides in Skincare" loading="lazy" /></div>
+      <div class="nb">
+        <div class="nl">Ingredients</div>
         <div class="article-title">Copper peptides: what the research says and what I'm currently testing</div>
-        <p class="article-excerpt">GHK-Cu has more clinical backing than most trending skincare ingredients — but do over-the-counter formulas deliver? I dug into the science before forming an opinion. Verdict pending.</p>
-        <div class="article-footer">
-          <span class="article-meta-sm">April 2026</span>
-          <span class="article-read-link">Read →</span>
-        </div>
+        <span class="article-meta-sm">April 2026</span>
       </div>
     </a>
 
 
-    <a href="/article-arbutin.html" class="article-card published" data-cat="ingredient">
-      <div class="article-img">
-        <img src="images/products/article-arbutin.png" alt="Arbutin Comparison: Coleman Compound vs Tosowoong" style="width:100%;height:100%;object-fit:cover;display:block;" />
-        <span class="article-cat-pill pill-ingredient">Ingredient Experiment</span>
-      </div>
-      <div class="article-body">
+    <a href="/article-arbutin.html" class="article-card published nc wide" data-cat="ingredient">
+      <div class="cv t-cream" aria-hidden="true"><span class="cv-lab">Ingredients</span><span class="cv-sub">Arbutin</span><span class="cv-wr">Well Rested</span><span class="cv-no">No. 03</span></div>
+      <div class="nb">
+        <div class="nl">Ingredients</div>
         <div class="article-title">Arbutin for dark spots: testing Coleman Compound vs. Tosowoong 7% + TXA</div>
-        <p class="article-excerpt">One is a $140 dermatologist-developed formula. The other is a $25 K-beauty cream with arbutin and tranexamic acid. I'm testing them side by side — on my mom's hands — to find out which one actually works.</p>
-        <div class="article-footer">
-          <span class="article-meta-sm">April 2026</span>
-          <span class="article-read-link">Read →</span>
-        </div>
+        <span class="article-meta-sm">April 2026</span>
       </div>
     </a>
 
 
-    <a href="/article-microneedling-aftercare.html" class="article-card published" data-cat="routine">
-      <div class="article-img">
-        <img src="images/products/article-microneedling-aftercare.png" alt="Microneedling Aftercare Guide" style="width:100%;height:100%;object-fit:cover;display:block;" />
-        <span class="article-cat-pill pill-routine">Post-Procedure Guide</span>
-      </div>
-      <div class="article-body">
+    <a href="/article-microneedling-aftercare.html" class="article-card published nc" data-cat="routine">
+      <div class="cv t-green" aria-hidden="true"><span class="cv-lab">In-Office</span><span class="cv-sub">Microneedling<br><em>Aftercare</em></span><span class="cv-wr">Well Rested</span><span class="cv-no">No. 02</span></div>
+      <div class="nb">
+        <div class="nl">In-Office</div>
         <div class="article-title">Microneedling aftercare: a day-by-day guide to healing and optimizing results</div>
-        <p class="article-excerpt">What you apply in the days after microneedling matters as much as the treatment itself. Here's exactly what to use — and what to avoid — from treatment day through full routine resumption.</p>
-        <div class="article-footer">
-          <span class="article-meta-sm">April 2026</span>
-          <span class="article-read-link">Read →</span>
-        </div>
+        <span class="article-meta-sm">April 2026</span>
       </div>
     </a>
 
 
-    <a href="/article-summer-skincare.html" class="article-card published" data-cat="routine">
-      <div class="article-img">
-        <img src="images/products/article-summer-skincare.png" alt="The Summer Skincare Edit" style="width:100%;height:100%;object-fit:cover;display:block;" />
-        <span class="article-cat-pill pill-routine">Seasonal Guide</span>
-      </div>
-      <div class="article-body">
+    <a href="/article-summer-skincare.html" class="article-card published nc" data-cat="routine">
+      <div class="cv t-sage" aria-hidden="true"><span class="cv-lab">Routines</span><span class="cv-sub">Summer<br><em>Skin Care</em></span><span class="cv-wr">Well Rested</span><span class="cv-no">No. 01</span></div>
+      <div class="nb">
+        <div class="nl">Routines</div>
         <div class="article-title">The summer skincare edit: what to swap, pause, and protect</div>
-        <p class="article-excerpt">Summer is the hardest season for anti-aging skin. Here's how to refresh your routine — SPF beyond sunscreen, which procedures to pause, device protocol, and the product swaps that actually matter.</p>
-        <div class="article-footer">
-          <span class="article-meta-sm">May 2026</span>
-          <span class="article-read-link">Read →</span>
-        </div>
+        <span class="article-meta-sm">May 2026</span>
       </div>
     </a>
 
@@ -945,10 +719,10 @@
 <section class="topics-section reveal">
   <h2 class="topics-title">Browse by <em>topic</em></h2>
   <div class="topics-grid">
-    <div class="topic-item"><div class="topic-icon">🌅</div><div class="topic-name">Routine Guides</div><div class="topic-count">6 articles live</div></div>
-    <div class="topic-item"><div class="topic-icon">⚗️</div><div class="topic-name">Ingredient Spotlights</div><div class="topic-count">8 articles live</div></div>
-    <div class="topic-item"><div class="topic-icon">🏷️</div><div class="topic-name">Brand Reviews</div><div class="topic-count">1 article live</div></div>
-    <div class="topic-item"><div class="topic-icon">🌙</div><div class="topic-name">Sleep & Skin Science</div><div class="topic-count">1 article live</div></div>
+    <a class="topic-item" href="/skin-care-routines.html" style="text-decoration:none;display:block;"><div class="topic-name">Skin Care Routines</div><div class="topic-count">28 articles</div></a>
+    <a class="topic-item" href="/at-home-skin-care-devices.html" style="text-decoration:none;display:block;"><div class="topic-name">At-Home Devices</div><div class="topic-count">4 articles</div></a>
+    <a class="topic-item" href="/in-office-skin-treatments.html" style="text-decoration:none;display:block;"><div class="topic-name">In-Office Treatments</div><div class="topic-count">8 articles</div></a>
+    <a class="topic-item" href="/perimenopause-skin-care.html" style="text-decoration:none;display:block;"><div class="topic-name">Perimenopause Skin</div><div class="topic-count">8 articles</div></a>
   </div>
 </section>
 
