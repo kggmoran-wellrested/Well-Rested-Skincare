@@ -768,3 +768,19 @@ Build it by repackaging IG ingredient carousel content + existing article resear
 
 **Oct 23, 2026:**
 - **New article: article-laser-treatments.html** ("Laser Treatments Compared, From Gentlest to Strongest"). In-Office. HTML comparison table (Clear + Brilliant, IPL/BBL, Moxi, CoolPeel, Fraxel Dual, Halo, CO2) with "also called" names, downtime, sessions, typical cost and "Not good for melasma" flags on IPL/BBL, CoolPeel, Halo, CO2. Plus a plain-language section per treatment, a concern guide and provider questions. Katherine has had two rounds of CO2. The CoolPeel cost floor ($800) is Katherine's own number. Article + Breadcrumb + FAQPage schema. Hero/og image: images/products/laser-treatments-compared.jpg (1200x630). Now the featured article on editorial.html (PDGF moved into the grid), first card in the index.html editorial grid, added to sitemap.xml.
+
+---
+
+## Editorial Cover System (approved by Katherine, Nov 28, 2026)
+
+Katherine found the old flatlay images disjointed. Reference sites for the look she wants: goop.com and healf.com (clean, one idea per image, lots of space).
+
+Cards in the grid on `editorial.html` no longer use flatlays or excerpts. Each card is `<a class="article-card published nc" data-cat="...">` with a cover (`.cv`) and a short text block (`.nb`: topic label, title, date and read time).
+- **Typographic cover (default):** `<div class="cv t-TINT" aria-hidden="true">` with `cv-lab` (topic), `cv-sub` (two or three word subject, last line in `<em>`), `cv-wr` ("Well Rested") and `cv-no` (issue number).
+- **Photo cover:** `<div class="cv cv-photo"><img ... /></div>`. Only close, single-subject photos with no text overlay and no collage (hands, texture, a treatment in progress), or Katherine's own photos for personal articles.
+- **One tint per topic:** In-Office `t-green`, Routines `t-sage`, Ingredients `t-cream`, Perimenopause `t-sand`, Devices `t-ink`, Gift Guide `t-tan`. Use only these six topic labels on cards.
+- **Issue numbers:** each new article takes the next number and existing numbers never change. The jowls article (featured Nov 28) is No. 46.
+- **Wide cards:** add class `wide` to cards at grid positions 1, 10, 15, 24, 29, 38, 43 (index % 14 is 0 or 9). When a new card is added at the top, move the `wide` class so the positions stay the same.
+- New articles should not get a flatlay. Give the article page its own single-subject photo, or ask Katherine for one of hers.
+
+**Font fix (same date):** every page asked Google Fonts for "Cormorant Garant", which does not exist, so headlines fell back to a Times-style serif. All pages now use `Cormorant Garamond`. Use that name in any new page.
