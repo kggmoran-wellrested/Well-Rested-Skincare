@@ -207,6 +207,7 @@
     .cart-fine { font-size: 12px; color: var(--ink-faint); margin-top: 10px; line-height: 1.6; }
 
     .week { margin-top: 56px; }
+    .results.locked .week, .results.locked .save-one { display: none; }
     .week-grid { display: grid; grid-template-columns: repeat(7, 1fr); border: 1px solid var(--border); background: var(--white); margin-top: 18px; }
     .day { border-right: 1px solid var(--border); padding: 14px 10px; font-size: 13px; line-height: 1.5; }
     .day:last-child { border-right: none; }
@@ -411,9 +412,9 @@
 
       <section class="quiz-signup" id="quiz-signup">
         <div class="qs-text">
-          <div class="eyebrow">Before you shop</div>
-          <h2>Want this routine <em>in your inbox?</em></h2>
-          <p>I'll email you a link back to these exact results, plus my free Anti-Aging Starter Guide. After that, one short Sunday note a week on what I'm reading and testing on my own skin. Unsubscribe any time.</p>
+          <div class="eyebrow">One more step</div>
+          <h2>Unlock your <em>night by night schedule</em></h2>
+          <p>Enter your email to unlock which night gets what, plus a one-page printable schedule. I'll also email you a link back to these exact results and my free Anti-Aging Starter Guide. After that, one short Sunday note a week on what I'm reading and testing on my own skin. Unsubscribe any time.</p>
         </div>
         <form action="https://wellrestedskincare.us7.list-manage.com/subscribe/post?u=e19c8770792d8aef42cc9cc10&amp;id=0b2fa22813&amp;f_id=007fefe4f0" method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" class="validate qs-form" target="_blank">
           <div class="mc-row">
@@ -424,7 +425,7 @@
             <input type="hidden" name="ROUTINE" id="mce-ROUTINE" value="">
             <input type="hidden" name="tags" value="8769726">
             <div style="position: absolute; left: -5000px;" aria-hidden="true"><input type="text" name="b_e19c8770792d8aef42cc9cc10_0b2fa22813" tabindex="-1" value=""></div>
-            <button type="submit" class="btn btn-solid" name="subscribe" id="mc-embedded-subscribe">Email me my routine</button>
+            <button type="submit" class="btn btn-solid" name="subscribe" id="mc-embedded-subscribe">Unlock my schedule</button>
           </div>
         </form>
       </section>
@@ -907,8 +908,24 @@
     $('sheet').innerHTML = h;
   }
 
+  var UNLOCK_KEY = 'wrQuizUnlocked';
+  function isUnlocked() { if (window.__wrUnlocked) return true; try { return localStorage.getItem(UNLOCK_KEY) === '1'; } catch (e) { return false; } }
+  function setUnlocked() { window.__wrUnlocked = true; try { localStorage.setItem(UNLOCK_KEY, '1'); } catch (e) {} applyLock(); }
+  function applyLock() {
+    var u = isUnlocked(), res = $('results');
+    res.classList.toggle('locked', !u);
+    if (u) {
+      var s = $('quiz-signup');
+      s.querySelector('.eyebrow').textContent = 'Unlocked';
+      s.querySelector('h2').innerHTML = 'Your schedule is <em>just below</em>';
+      s.querySelector('p').textContent = 'Check your inbox for a link back to these exact results, plus my free Anti-Aging Starter Guide.';
+      $('mc-embedded-subscribe-form').style.display = 'none';
+    }
+  }
+
   function showResults(scroll) {
     var r = build();
+    applyLock();
     $('quiz').style.display = 'none';
     $('results').classList.add('show');
     $('am-list').innerHTML = r.am.map(itemHTML).join('');
@@ -950,7 +967,12 @@
   Array.prototype.forEach.call(document.querySelectorAll('.tier-toggle button'), function (b) {
     b.addEventListener('click', function () { answers.tier = b.getAttribute('data-tier'); showResults(false); });
   });
-  $('mc-embedded-subscribe-form').addEventListener('submit', function () { $('mce-ROUTINE').value = location.href; if (typeof gtag === 'function') gtag('event', 'quiz_signup', { tier: answers.tier }); });
+  $('mc-embedded-subscribe-form').addEventListener('submit', function () {
+    $('mce-ROUTINE').value = location.href + (location.hash ? '&' : '#') + 'u=1';
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test($('mce-EMAIL').value.trim())) return;
+    if (typeof gtag === 'function') gtag('event', 'quiz_signup', { tier: answers.tier });
+    setTimeout(setUnlocked, 600);
+  });
   $('cart-all').addEventListener('click', function () { if (typeof gtag === 'function') gtag('event', 'routine_cart_click', { tier: answers.tier, scope: 'essentials' }); });
   $('cart-full').addEventListener('click', function () { if (typeof gtag === 'function') gtag('event', 'routine_cart_click', { tier: answers.tier, scope: 'full' }); });
   $('next').addEventListener('click', function () { go(1); });
@@ -979,6 +1001,8 @@
   var valid = true, h = location.hash.replace(/^#/, '');
   if (h) {
     h.split('&').forEach(function (kv) { var p = kv.split('='); answers[p[0]] = decodeURIComponent(p[1] || ''); });
+    if (answers.u === '1') { window.__wrUnlocked = true; try { localStorage.setItem(UNLOCK_KEY, '1'); } catch (e) {} }
+    delete answers.u;
     Q.forEach(function (q) {
       var vals = q.multi ? String(answers[q.id] || '').split(',') : [answers[q.id]];
       if (!vals.length || vals.length > (q.multi || 1) || !vals.every(function (v) { return q.opts.some(function (o) { return o.v === v; }); })) valid = false;
