@@ -166,6 +166,10 @@
     .routine-head h3 em { color: var(--teal); }
 
     /* Treatment finder */
+    .hero { padding: 116px 60px 30px; }
+    .hero .lede { margin-bottom: 0; }
+    main.section { padding-top: 34px; }
+    #tf .tf-note { font-size: 13px; color: var(--ink-light); margin-top: 18px; }
     #tf { max-width: 720px; margin: 0 auto; font-size: 17px; line-height: 1.55; --bg: var(--white); --card: #fff; --soft: var(--ink-light); --sage: var(--teal-deep); --sage2: var(--teal); --line: var(--border); --gold: #8A7A5C; --tint: #EAF1E8; }
     #tf h2, #tf h3 { letter-spacing: 0; }
     #tf .k { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 0.18em; color: var(--teal); text-transform: uppercase; }
@@ -207,7 +211,9 @@
       nav { padding: 0 20px; height: 56px; }
       .nav-links { display: none; }
       .nav-cta { padding: 8px 14px; font-size: 9px; }
-      .hero { padding: 100px 20px 44px; }
+      .hero { padding: 84px 20px 20px; }
+      .hero h1 { font-size: 34px; }
+      main.section { padding-top: 22px; }
       .hero .lede { padding-left: 16px; font-size: 15px; }
       .section { padding: 44px 20px; }
       .two { grid-template-columns: 1fr; }
@@ -242,26 +248,27 @@
   <div class="inner">
     <div class="eyebrow">In-office treatment finder for women over 40</div>
     <h1>Which treatments are worth <em>asking about</em>?</h1>
-    <p class="lede">Botox or filler? Laser or microneedling? I read about in-office treatments all the time, and it is hard to know which ones fit your skin, your calendar and your budget. Answer seven questions and I'll give you a short list to take to a consult, with the questions to ask. I'm Katherine, I'm 48 and a nurse, and I've had several of these myself.</p>
+    <p class="lede">Answer seven questions and get a short list of in-office treatments worth asking about, with the questions to bring to your consult. I'm Katherine, a 48 year old nurse, and I've had several of these myself.</p>
   </div>
 </header>
 
 <main class="section">
 <div id="tf">
-<section id="intro">
+<section id="intro" style="display:none">
   <div class="k">Seven questions, about two minutes</div>
   <h2 style="font-size:34px;margin:8px 0 12px;">In-Office Treatment <em>Finder</em></h2>
   <p class="start-note">You'll get two to four treatments worth asking about, what to expect from each, and a one page checklist for your consult. No email needed to see your results. This is education, not medical advice.</p>
   <button class="btn btn-solid" id="start">Start</button>
 </section>
 
-<section id="quiz">
+<section id="quiz" style="display:block">
   <div class="k" id="qcount"></div>
   <div class="bar"><i id="prog"></i></div>
   <h2 id="qtitle"></h2>
   <p id="qhint"></p>
   <div class="opts" id="opts"></div>
   <div class="nav"><button class="ghost" id="back">Back</button><button class="btn btn-solid" id="next">Next</button></div>
+  <p class="tf-note">About two minutes. No email needed to see your results. Education, not medical advice.</p>
 </section>
 
 <section id="results">
@@ -389,7 +396,7 @@ const A={};let i=0,LAST=null,PRINTBACK=null;const $=id=>document.getElementById(
 function show(id){['intro','quiz','results','sheet'].forEach(s=>$(s).style.display=s===id?'block':'none');const y=$('tf').getBoundingClientRect().top+window.scrollY-80;window.scrollTo(0,id==='intro'?0:y)}
 function render(){const q=Q[i];$('qcount').textContent='Question '+(i+1)+' of '+Q.length;$('prog').style.width=(i/Q.length*100)+'%';$('qtitle').textContent=q.t;$('qhint').textContent=q.h;$('qhint').style.display=q.h?'block':'none';
  const o=$('opts');o.innerHTML='';
- $('next').textContent=i===Q.length-1?'See my shortlist':'Next';const sel=A[q.id]||(A[q.id]=[]);
+ $('next').textContent=i===Q.length-1?'See my shortlist':'Next';$('back').style.visibility=i===0?'hidden':'visible';const sel=A[q.id]||(A[q.id]=[]);
  q.o.forEach(([v,l])=>{const b=document.createElement('button');b.className='opt'+(sel.includes(v)?' on':'');b.textContent=l;if(q.id==='c'&&sel.includes(v)&&sel.length>1){const n=document.createElement('span');n.className='ord';n.textContent=sel.indexOf(v)===0?'Most':'Also';b.appendChild(n)}b.onclick=()=>{
   if(q.max===1){A[q.id]=[v]}else{let s=A[q.id];if(s.includes(v))s.splice(s.indexOf(v),1);else{if(q.solo&&v===q.solo)s.length=0;else if(q.solo&&s.includes(q.solo))s.splice(s.indexOf(q.solo),1);if(s.length>=q.max)s.shift();s.push(v)}}render()};o.appendChild(b)});
  $('next').disabled=(A[q.id]||[]).length<q.min}
@@ -444,9 +451,10 @@ function sheet(){const L=LAST;
 $('tosheet').onclick=sheet;$('toresults').onclick=()=>show('results');$('print').onclick=()=>{window.print()};window.addEventListener('beforeprint',()=>{if(LAST&&$('sheet').style.display!=='block'){const y=window.scrollY;sheet();PRINTBACK=y}});window.addEventListener('afterprint',()=>{if(PRINTBACK!==null){show('results');window.scrollTo(0,PRINTBACK);PRINTBACK=null}});
 $('tf-form').addEventListener('submit',()=>{setTimeout(()=>{$('tf-form').style.display='none';$('tf-done').style.display='block'},400);if(window.gtag)gtag('event','treatment_finder_signup')});
 $('start').onclick=()=>{i=0;show('quiz');render()};
-$('next').onclick=()=>{if(i<Q.length-1){i++;render()}else results()};
-$('back').onclick=()=>{if(i>0){i--;render()}else show('intro')};
-$('again').onclick=()=>{Object.keys(A).forEach(k=>delete A[k]);i=0;show('intro')};
+$('next').onclick=()=>{if(i===0&&window.gtag)gtag('event','treatment_finder_start');if(i<Q.length-1){i++;render()}else results()};
+$('back').onclick=()=>{if(i>0){i--;render()}};
+$('again').onclick=()=>{Object.keys(A).forEach(k=>delete A[k]);i=0;show('quiz');render()};
+render();
 </script>
 </body>
 </html>
